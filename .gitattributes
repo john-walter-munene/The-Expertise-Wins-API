@@ -1,0 +1,11 @@
+# Shell scripts run inside Linux containers: never convert their line endings.
+*.sh text eol=lf
+
+# Entrypoints are exec'd by the container, so the shebang must stay the first
+# bytes of the file.
+.devcontainer/entrypoint.sh text eol=lf
+.devcontainer/db-entrypoint.sh text eol=lf
+
+# Dockerfiles must stay plain UTF-8. A BOM before FROM breaks the build.
+Dockerfile text eol=lf working-tree-encoding=UTF-8
+.devcontainer/Dockerfile text eol=lf working-tree-encoding=UTF-8

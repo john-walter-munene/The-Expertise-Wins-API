@@ -5,7 +5,7 @@ set -eu
 # Initialize/repair the CLI volume on first use, then leave it cached.
 if ! node -e "require.resolve('axios', { paths: ['/workspace/cli'] })" >/dev/null 2>&1; then
   echo "Installing CLI dependencies into cli_node_modules..."
-  npm ci --prefix /workspace/cli
+  PUPPETEER_SKIP_DOWNLOAD=true npm ci --prefix /workspace/cli
 fi
 
 # The bind mount and named volumes hide dependencies baked into the image.
@@ -17,7 +17,7 @@ install_if_missing() {
   dir="$2"
   if ! node -e "require.resolve('$label', { paths: ['$dir'] })" >/dev/null 2>&1; then
     echo "Installing dependencies into $dir/node_modules..."
-    npm ci --prefix "$dir"
+    PUPPETEER_SKIP_DOWNLOAD=true npm ci --prefix "$dir"
   fi
 }
 
