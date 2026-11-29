@@ -12,6 +12,12 @@ RUN npm ci
 # Install CLI dependencies in the image so a newly-created cli_node_modules
 # volume is initialized with them. The entrypoint also repairs older empty
 # volumes that already exist on developer machines.
+# Puppeteer would otherwise download Chrome from storage.googleapis.com during
+# install. The scraper drives a system Chrome/Edge instead, so skip it in the
+# image and keep the browser in a named volume (see entrypoint.sh) so a
+# flaky download cannot break `docker compose build`.
+ENV PUPPETEER_SKIP_DOWNLOAD=true
+
 COPY cli/package.json cli/package-lock.json ./cli/
 RUN npm ci --prefix cli
 

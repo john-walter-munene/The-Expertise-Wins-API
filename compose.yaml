@@ -25,7 +25,12 @@ services:
       # published 3001 port to serve the frontend to the host.
       HOSTNAME: 0.0.0.0
     ports:
-      - "3000:3000"
+      # Dockerized CLI commands (`docker compose run --rm --no-deps app ...`) run a
+      # throwaway container from THIS service, so these mappings must match the
+      # running app: the backend listens on PORT=3201 (backend/.env) and the
+      # frontend on 3001, both INSIDE the container. The browser calls
+      # NEXT_PUBLIC_API_URL=http://localhost:3201/api, so publish 3201:3201.
+      - "3201:3201"
       - "3001:3001"
     depends_on:
       db:
@@ -33,16 +38,32 @@ services:
 
   db:
     image: postgres:16-alpine
+    # Runs the CLI in this container, so those commands need no throwaway
+    # container. On first boot it downloads Node; `postgres` then starts as usual.
+    entrypoint: ["/bin/sh", "/workspace/.devcontainer/db-entrypoint.sh"]
+    command: ["boot"]
+    working_dir: /workspace
     environment:
       POSTGRES_DB: ${POSTGRES_DB:-expertise_wins}
       POSTGRES_USER: ${POSTGRES_USER:-tew}
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-tew_local_dev}
+      # The CLI reads DATABASE_URL from the process environment first. Inside
+      # this container the database is on localhost:5432 (backend/.env points
+      # at the published host port, 5433, which does not exist in here).
+      DATABASE_URL: postgresql://${POSTGRES_USER:-tew}:${POSTGRES_PASSWORD:-tew_local_dev}@localhost:5432/${POSTGRES_DB:-expertise_wins}?schema=public
     ports:
       # Host 5432 is occupied by a local PostgreSQL 18 service; publish the
       # container on 5433 so host clients connect to THIS database, not the
       # local one.
       - "5433:5432"
     volumes:
+      # Read/write, like the app container, so `npm run sync` (which reads the
+      # dumps and may reconcile them) works here unchanged.
+      - .:/workspace
+      # Reuse the app container's dependency volumes: nothing installs twice.
+      - root_node_modules:/workspace/node_modules
+      - backend_node_modules:/workspace/backend/node_modules
+      - cli_node_modules:/workspace/cli/node_modules
       - postgres_data:/var/lib/postgresql/data
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
