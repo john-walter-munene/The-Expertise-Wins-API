@@ -34,28 +34,26 @@ if (-not (Test-Path backend/.env)) { Copy-Item backend/.env.example backend/.env
 if (-not (Test-Path frontend/.env)) { Copy-Item frontend/.env.example frontend/.env }
 docker compose config --quiet
 docker compose up -d db
-docker compose run --rm app npm run --prefix backend prisma:generate
-docker compose run --rm app npm run --prefix backend prisma:migrate -- --name init
-docker compose run --rm app npm run --prefix backend seed:check
-docker compose run --rm app npm run sync
+docker compose exec db npm run --prefix backend prisma:generate
+docker compose exec db npm run --prefix backend prisma:migrate -- --name init
+docker compose exec db npm run --prefix backend seed:check
+docker compose exec db npm run sync
 docker compose up -d app
 ```
 
 Set `ADMIN_EMAIL` and `ADMIN_PASSWORD` in `backend/.env` before syncing. The sync promotes an existing user with that email without changing its password, or creates an active admin if the user does not exist. Passwords are stored as bcrypt hashes.
 
-The first `docker compose run app` builds the shared image, including frontend dependencies, and can take a few minutes; later runs reuse the image.
+The first start of `db` takes about a minute: it downloads Node and the Prisma engines into that container once, and keeps them until the container is re-created.
 
-Run daily CLI commands on the host when you want to edit and inspect dumps directly. Install CLI dependencies once:
+Run the daily CLI commands inside the `db` container, which is the one place where the CLI and the database both exist:
 
 ```powershell
-npm ci --prefix cli
-npm run expertise
-npm run settlement
+docker compose exec db npm run expertise
+docker compose exec db npm run settlement
+docker compose exec db npm run sync
 ```
 
-These commands write to the shared CLI files; they do not start another API or database. Sync reviewed dumps into the Docker database with `docker compose run --rm app npm run sync`. The scrape and settlement commands can also run in Docker with `docker compose run --rm app npm run expertise` and `docker compose run --rm app npm run settlement`.
-
-The Docker image includes CLI dependencies. When Compose first starts with an empty or older `cli_node_modules` volume, its entrypoint installs the CLI dependencies into that volume automatically. You can then run `docker compose run --rm --no-deps app npm run expertise` directly.
+`exec` runs each command in the container Compose already started, so nothing new is created and nothing has to be installed on the host. The repository is bind-mounted, so the JSON dumps these commands write appear in your working copy where you can review them. When Compose first starts `db` with an empty or older `cli_node_modules` volume, the entrypoint installs the CLI dependencies into that volume automatically.
 
 Stop the services while preserving data:
 
@@ -65,31 +63,31 @@ docker compose down
 
 `docker compose down --volumes` also erases PostgreSQL data and dependency caches. That is destructive and resets the environment.
 
-For local development, the API, frontend, and PostgreSQL use host ports `3000`, `3001`, and `5432`. Frontend settings live in `frontend/.env`; API/database and admin settings live in `backend/.env`. The API container connects to PostgreSQL at `db:5432`; host-run CLI sync uses `localhost:5432`. Dependency and database data live in Docker volumes, so `docker compose down` keeps them. These ports and development servers are not a production deployment; keep the database private and configure production access controls before publishing the site.
+For local development, the API, frontend, and PostgreSQL use host ports `3201`, `3200`, and `5441`. Frontend settings live in `frontend/.env`; API/database and admin settings live in `backend/.env`. Inside the containers, the API listens on `3201`, the frontend on `3001`, and PostgreSQL on `5432`. Dependency and database data live in Docker volumes, so `docker compose down` keeps them. These ports and development servers are not a production deployment; keep the database private and configure production access controls before publishing the site.
 
 ## Daily Workflow
 
 ```powershell
-# Morning: scrape and print cards locally, then sync the reviewed dumps into Docker
-npm run expertise
-docker compose run --rm app npm run sync
+# Morning: scrape and print cards, then sync the reviewed dumps into the database
+docker compose exec db npm run expertise
+docker compose exec db npm run sync
 
 # Later: paste yesterday's results into cli/settlement/settlement-template.txt
-npm run settlement
-docker compose run --rm app npm run sync
+docker compose exec db npm run settlement
+docker compose exec db npm run sync
 ```
 
-`docker compose run --rm app npm run sync:prod` targets production and uses `.env.production`.
+Every command runs inside the already-running `db` container, so none of them creates a container or needs Node on the host. `sync:prod` is the exception: it must run on the host (`npm run sync:prod`) because the container exports a local `DATABASE_URL` that would override `.env.production`.
 
 ## Default Ports
 
-| Service | Host URL | Docker Compose URL |
+| Service | Host URL | Inside the containers |
 |---|---|---|
-| Backend API | `http://localhost:3000` | `http://localhost:3000` (inside containers: `app:3000`) |
-| Frontend | `http://localhost:3001` | `http://localhost:3001` |
-| PostgreSQL | `localhost:5432` | `localhost:5432` (inside containers: `db:5432`) |
+| Backend API | `http://localhost:3201` | `localhost:3201` (`app`), reachable from `db` at `localhost:5432` for Postgres |
+| Frontend | `http://localhost:3200` | `localhost:3001` (`app`) |
+| PostgreSQL | `localhost:5441` (loopback only) | `localhost:5432` inside `db` |
 
-Use `docker compose run --rm app npm run sync` to run the local sync against the Compose database. `docker compose run --rm app npm run sync:prod` remains an explicit production operation and uses `.env.production`.
+`docker compose exec db npm run sync` pushes the dumps into the Compose database. `npm run sync:prod` is a separate, explicit production operation that uses `.env.production` and runs on the host.
 
 ## API Areas
 
@@ -111,7 +109,7 @@ Tokens are issued **only by an admin** and **only for a specific registered, act
 - A token can only be redeemed by the account it was issued to, while signed in. Anonymous redemption is no longer supported.
 - A token's owner cannot be changed after creation, so access cannot be transferred.
 - Revoke disables a token while retaining its record; `DELETE /api/admin/subscription-tokens/:id` permanently deletes it.
-- Run backend service-logic checks in Docker with `docker compose run --rm --no-deps app npm run --prefix backend test`; they use mocked persistence and do not require PostgreSQL.
+- Run backend service-logic checks with `docker compose exec db npm run --prefix backend test`; they use mocked persistence and do not require PostgreSQL.
 
 ### User accounts
 
@@ -151,13 +149,13 @@ The current release scope and remaining acceptance work are in [`docs/roadmap.md
 
 ### Operational Notes
 
-- **Settlement flows to the database.** `npm run settlement` records results in the dump (defaulting to yesterday's file, or an explicit `--date`); `docker compose run --rm app npm run sync` publishes them, so win rate and ROI update automatically. Review the generated settlement before syncing.
+- **Settlement flows to the database.** `docker compose exec db npm run settlement` records results in the dump (defaulting to yesterday's file, or an explicit `--date`); `docker compose exec db npm run sync` publishes them, so win rate and ROI update automatically. Review the generated settlement before syncing.
 - **Settlement defaults are channel-aware.** An unmarked free-channel pick settles as a **loss**; an unmarked paid-group (VIP/MaxBet) pick settles as a **win**. Explicit `✅✅` / `❎❎` markers always override the default, a `Refunded ♻️♻️` card settles as **void**, and a `Plays today...♻️♻️` card settles as a **win** for the day it was published while being flagged **carried forward** for the next day's settlement (`npm run --prefix cli settlement next`).
 - **Live tips are day-scoped.** Daily tips are intended to show the current Nairobi day across tiers; historical tips belong in the archive. Admin tip management defaults to today and provides today/yesterday filters for daily review and settlement.
 - **Admins see every tier.** The tips page loads Free, VIP, and MaxBet for an admin account; the public tips list intentionally exposes only the public (Free) product.
 - **Single-tip settlement supports every selection.** From Admin → Tips, choose Settle, set the overall outcome, then set each selection's outcome (or apply the overall outcome to all) and save once.
 - **Syncing is safe and idempotent.** The Docker sync command validates every dump before writing, masks the database password in its output, and refuses to run against a half-configured environment. Running it repeatedly never duplicates tips or discards settled results.
-- **Regenerate the Prisma client** after any `schema.prisma` change (`docker compose run --rm app npm run --prefix backend prisma:generate`). A stale client silently omits newly added models and causes runtime failures in code that references them.
+- **Regenerate the Prisma client** after any `schema.prisma` change (`docker compose exec db npm run --prefix backend prisma:generate`). A stale client silently omits newly added models and causes runtime failures in code that references them.
 
 ## License
 
