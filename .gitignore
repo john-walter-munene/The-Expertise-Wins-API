@@ -149,3 +149,5 @@ fe.out
 fe.err
 b.out
 b.err
+
+vercel-deploy.mjs
