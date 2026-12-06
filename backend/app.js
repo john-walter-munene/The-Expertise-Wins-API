@@ -21,9 +21,7 @@ const app = express();
 
 // Read allowed origins from CORS_ORIGIN as a comma separated list
 const allowedOrigins = (process.env.CORS_ORIGIN || "http://localhost:3001")
-  .split(",")
-  .map((origin) => origin.trim())
-  .filter(Boolean);
+  .split(",").map((origin) => origin.trim()).filter(Boolean);
 
 // Allow listed origins and non browser tools, and reject others without a server error
 app.use(
@@ -69,8 +67,13 @@ app.use((req, res) => {
 // Handle errors from every route
 app.use(errorHandler);
 
-// Start the server
-const PORT = process.env.PORT || 3000;
-app.listen(PORT, () => {
-  console.log(`🎯 The Expertise Wins API running on port ${PORT}`);
-});
+// Start the server (skipped when imported by the serverless entry point)
+if (require.main === module) {
+  const PORT = process.env.PORT || 3000;
+  app.listen(PORT, () => {
+    console.log(`🎯 The Expertise Wins API running on port ${PORT}`);
+  });
+}
+
+// Export the app for Vercel and for tests
+module.exports = app;

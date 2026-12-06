@@ -1,0 +1,1515 @@
+[
+  {
+    "source": "freetips",
+    "externalId": null,
+    "sport": "Football",
+    "competition": "Bet of the Day",
+    "league": "Bet of the Day",
+    "country": null,
+    "homeTeam": "Barcelona",
+    "awayTeam": "Atletico Madrid",
+    "kickoff": "02 Dec 20:30",
+    "market": "Win & BTTS Yes",
+    "selection": "Barcelona Win & BTTS",
+    "odds": 2.3,
+    "stakeUnits": 3,
+    "previewTitle": "Barcelona vs Atletico Madrid Predictions & Betting Tips - Barca to Win and Extend Lead in La Liga",
+    "preview": "Barcelona have returned to their best, scoring 23 goals in six straight victories. One of those was a 2-1 win at Atletico Madrid, the La Liga leaders to go one better at Camp Nou.",
+    "verdict": "Barcelona have returned to their best, scoring 23 goals in six straight victories. One of those was a 2-1 win at Atletico Madrid, the La Liga leaders to go one better at Camp Nou.",
+    "tips": [
+      {
+        "bookmaker": "Stake.com",
+        "selection": "Barcelona Win & BTTS",
+        "market": "Win & BTTS Yes",
+        "odds": 2.3,
+        "units": 3,
+        "betUrl": "https://www.freetips.com/link/422d030210308094711/",
+        "outcome": "win",
+        "status": "settled"
+      },
+      {
+        "bookmaker": "Stake.com",
+        "selection": "Barcelona Win 3-1",
+        "market": "Correct Score",
+        "odds": 10,
+        "units": 1,
+        "betUrl": "https://www.freetips.com/link/422d030210308094711/",
+        "outcome": "win",
+        "status": "settled"
+      }
+    ],
+    "analytics": null,
+    "confidenceIndex": null,
+    "predictedScore": null,
+    "detailsUrl": "https://www.freetips.com/football/spanish-la-liga/barcelona-vs-atletico-madrid-predictions-betting-tips-20261130-0035/",
+    "status": "settled",
+    "result": null,
+    "outcome": "win",
+    "extraTips": [
+      {
+        "selection": "Barcelona Win 3-1",
+        "market": "Correct Score",
+        "odds": 10,
+        "stakeUnits": 1,
+        "outcome": "win",
+        "status": "settled"
+      }
+    ],
+    "scrapedAt": "2026-12-02T17:15:44.887Z"
+  },
+  {
+    "source": "freetips",
+    "externalId": null,
+    "sport": "Cricket",
+    "competition": "Cricket",
+    "league": "Cricket",
+    "country": null,
+    "homeTeam": "Australia",
+    "awayTeam": "England 5th T20I",
+    "kickoff": null,
+    "market": "Result",
+    "selection": "England Win",
+    "odds": 1.76,
+    "stakeUnits": 2,
+    "previewTitle": "Australia vs England 5th T20I Betting Tips - England to secure 4-1 series win over Aussies",
+    "preview": "England are tipped to claim the series 4-1, with Mitchell Marsh and Aneurin Donald backed to keep the runs flowing. Riley Meredith and Henry Crocombe are my picks to star with the ball.",
+    "verdict": "England are tipped to claim the series 4-1, with Mitchell Marsh and Aneurin Donald backed to keep the runs flowing. Riley Meredith and Henry Crocombe are my picks to star with the ball.",
+    "tips": [
+      {
+        "bookmaker": "Planbet",
+        "selection": "England Win",
+        "market": "Result",
+        "odds": 1.76,
+        "units": 2,
+        "betUrl": "https://www.freetips.com/link/6a320699240918101555/",
+        "outcome": "win",
+        "status": "settled"
+      },
+      {
+        "bookmaker": "Stake.com",
+        "selection": "Mitchell Marsh",
+        "market": "Best Australia Batter",
+        "odds": 3,
+        "units": 1,
+        "betUrl": "https://www.freetips.com/link/f4936465260924081208/",
+        "outcome": "win",
+        "status": "settled"
+      },
+      {
+        "bookmaker": "10bet",
+        "selection": "Henry Crocombe",
+        "market": "Take Over 1.5 Wickets",
+        "odds": 2.75,
+        "units": 1,
+        "betUrl": "https://www.freetips.com/link/a82c3234190213122144/",
+        "outcome": "win",
+        "status": "settled"
+      },
+      {
+        "bookmaker": "Bc.Game Sport",
+        "selection": "Aneurin Donald",
+        "market": "Score Over 25.5 Runs",
+        "odds": 1.83,
+        "units": 1,
+        "betUrl": "https://www.freetips.com/link/f56557260105173714/",
+        "outcome": "win",
+        "status": "settled"
+      }
+    ],
+    "analytics": null,
+    "confidenceIndex": null,
+    "predictedScore": null,
+    "detailsUrl": "https://www.freetips.com/cricket/australia-vs-england-5th-t20i-betting-tips-20261130-0023/",
+    "status": "settled",
+    "result": null,
+    "outcome": "win",
+    "extraTips": [
+      {
+        "selection": "Mitchell Marsh",
+        "market": "Best Australia Batter",
+        "odds": 3,
+        "stakeUnits": 1,
+        "outcome": "win",
+        "status": "settled"
+      },
+      {
+        "selection": "Henry Crocombe",
+        "market": "Take Over 1.5 Wickets",
+        "odds": 2.75,
+        "stakeUnits": 1,
+        "outcome": "win",
+        "status": "settled"
+      },
+      {
+        "selection": "Aneurin Donald",
+        "market": "Score Over 25.5 Runs",
+        "odds": 1.83,
+        "stakeUnits": 1,
+        "outcome": "win",
+        "status": "settled"
+      }
+    ],
+    "scrapedAt": "2026-12-02T07:08:33.592Z"
+  },
+  {
+    "source": "freetips",
+    "externalId": null,
+    "sport": "Basketball",
+    "competition": "Basketball",
+    "league": "Basketball",
+    "country": null,
+    "homeTeam": "Adelaide 36ers",
+    "awayTeam": "South East Melbourne Phoenix",
+    "kickoff": null,
+    "market": "Game Total",
+    "selection": "Over 195.5",
+    "odds": 1.9,
+    "stakeUnits": 3,
+    "previewTitle": "Adelaide 36ers vs South East Melbourne Phoenix Tips & Live Stream - Cotton to shine in NBL",
+    "preview": "Adelaide -3.5 is backed to cover against the struggling Phoenix, with Bryce Cotton tipped for another 30-point performance in a high-scoring contest.",
+    "verdict": "Adelaide -3.5 is backed to cover against the struggling Phoenix, with Bryce Cotton tipped for another 30-point performance in a high-scoring contest.",
+    "tips": [
+      {
+        "bookmaker": "Bc.Game Sport",
+        "selection": "Over 195.5",
+        "market": "Game Total",
+        "odds": 1.9,
+        "units": 3,
+        "betUrl": "https://www.freetips.com/link/f56557260105173714/",
+        "outcome": "lose",
+        "status": "settled"
+      },
+      {
+        "bookmaker": "1xBet",
+        "selection": "Adelaide -3.5",
+        "market": "Handicap",
+        "odds": 1.9,
+        "units": 2,
+        "betUrl": "https://www.freetips.com/link/d6a163ef190612112956/",
+        "outcome": "win",
+        "status": "settled"
+      },
+      {
+        "bookmaker": "Stake.com",
+        "selection": "Bryce Cotton",
+        "market": "30+ Points",
+        "odds": 2.15,
+        "units": 1,
+        "betUrl": "https://www.freetips.com/link/f4936465260924081208/",
+        "outcome": "win",
+        "status": "settled"
+      }
+    ],
+    "analytics": null,
+    "confidenceIndex": null,
+    "predictedScore": null,
+    "detailsUrl": "https://www.freetips.com/basketball/adelaide-36ers-vs-south-east-melbourne-phoenix-tips-20261201-0036/",
+    "status": "settled",
+    "result": null,
+    "outcome": "lose",
+    "extraTips": [
+      {
+        "selection": "Adelaide -3.5",
+        "market": "Handicap",
+        "odds": 1.9,
+        "stakeUnits": 2,
+        "outcome": "win",
+        "status": "settled"
+      },
+      {
+        "selection": "Bryce Cotton",
+        "market": "30+ Points",
+        "odds": 2.15,
+        "stakeUnits": 1,
+        "outcome": "win",
+        "status": "settled"
+      }
+    ],
+    "scrapedAt": "2026-12-02T07:08:33.592Z"
+  },
+  {
+    "source": "freetips",
+    "externalId": null,
+    "sport": "Football",
+    "competition": "Football",
+    "league": "Football",
+    "country": null,
+    "homeTeam": "FC Seoul",
+    "awayTeam": "Melbourne Victory",
+    "kickoff": null,
+    "market": "Full-Time Result",
+    "selection": "FC Seoul Win",
+    "odds": 1.48,
+    "stakeUnits": 4,
+    "previewTitle": "FC Seoul vs Melbourne Victory Tips & Live Stream - Victory's ACL Two campaign to come to an end early",
+    "preview": "Seoul were runaway K-League champions this term & should be too strong for a Victory side who are winless across their last eight games in all comps.",
+    "verdict": "Seoul were runaway K-League champions this term & should be too strong for a Victory side who are winless across their last eight games in all comps.",
+    "tips": [
+      {
+        "bookmaker": "1xBet",
+        "selection": "FC Seoul Win",
+        "market": "Full-Time Result",
+        "odds": 1.48,
+        "units": 4,
+        "betUrl": "https://www.freetips.com/link/d6a163ef190612112956/",
+        "outcome": "lose",
+        "status": "settled"
+      }
+    ],
+    "analytics": null,
+    "confidenceIndex": null,
+    "predictedScore": null,
+    "detailsUrl": "https://www.freetips.com/football/fc-seoul-vs-melbourne-victory-tips-20261201-0035/",
+    "status": "settled",
+    "result": null,
+    "outcome": "lose",
+    "extraTips": [],
+    "scrapedAt": "2026-12-02T07:08:33.592Z"
+  },
+  {
+    "source": "freetips",
+    "externalId": null,
+    "sport": "Football",
+    "competition": "Greek Cup",
+    "league": "Greek Cup",
+    "country": null,
+    "homeTeam": "Olympiakos",
+    "awayTeam": "Panathinaikos",
+    "kickoff": null,
+    "market": "Both Teams to Score",
+    "selection": "BTTS Yes",
+    "odds": 1.85,
+    "stakeUnits": 2,
+    "previewTitle": "Olympiakos vs Panathinaikos Tips & Live Stream – Both Sides to Score in the Greek Cup",
+    "preview": "Stakes are not particularly high in this derby, as both sides have claimed three wins in their opening three rounds and are very close to securing playoff spots. Panathinaikos' attack is looking strong, with 28 goals in 12 league games, while Olympiakos have scored nine in three cup games. BTTS looks like the best bet here.",
+    "verdict": "Stakes are not particularly high in this derby, as both sides have claimed three wins in their opening three rounds and are very close to securing playoff spots. Panathinaikos' attack is looking strong, with 28 goals in 12 league games, while Olympiakos have scored nine in three cup games. BTTS looks like the best bet here.",
+    "tips": [
+      {
+        "bookmaker": "Stake.com",
+        "selection": "BTTS Yes",
+        "market": "Both Teams to Score",
+        "odds": 1.85,
+        "units": 2,
+        "betUrl": "https://www.freetips.com/link/422d030210308094711/",
+        "outcome": "lose",
+        "status": "settled"
+      }
+    ],
+    "analytics": null,
+    "confidenceIndex": null,
+    "predictedScore": null,
+    "detailsUrl": "https://www.freetips.com/football/olympiakos-vs-panathinaikos-tips-20261201-0009/",
+    "status": "settled",
+    "result": null,
+    "outcome": "lose",
+    "extraTips": [],
+    "scrapedAt": "2026-12-02T12:30:42.105Z"
+  },
+  {
+    "source": "freetips",
+    "externalId": null,
+    "sport": "Football",
+    "competition": "German Cup",
+    "league": "German Cup",
+    "country": null,
+    "homeTeam": "Bayer Leverkusen",
+    "awayTeam": "RB Leipzig",
+    "kickoff": null,
+    "market": "Both to Score/Total Goals",
+    "selection": "BTTS & Over 2.5",
+    "odds": 1.61,
+    "stakeUnits": 3,
+    "previewTitle": "Bayer Leverkusen vs Leipzig Tips & Live Stream – Goals on the Menu in the German Cup",
+    "preview": "Six of the last seven head to head matches between these sides ended with BTTS & over 3.5 goals, and considering recent numbers and forms, I expect the same outcome on Wednesday.",
+    "verdict": "Six of the last seven head to head matches between these sides ended with BTTS & over 3.5 goals, and considering recent numbers and forms, I expect the same outcome on Wednesday.",
+    "tips": [
+      {
+        "bookmaker": "Stake.com",
+        "selection": "BTTS & Over 2.5",
+        "market": "Both to Score/Total Goals",
+        "odds": 1.61,
+        "units": 3,
+        "betUrl": "https://www.freetips.com/link/422d030210308094711/",
+        "outcome": "win",
+        "status": "settled"
+      },
+      {
+        "bookmaker": "Stake.com",
+        "selection": "Over 3.5 Goals",
+        "market": "Total Goals",
+        "odds": 1.9,
+        "units": 2,
+        "betUrl": "https://www.freetips.com/link/422d030210308094711/",
+        "outcome": "win",
+        "status": "settled"
+      }
+    ],
+    "analytics": null,
+    "confidenceIndex": null,
+    "predictedScore": null,
+    "detailsUrl": "https://www.freetips.com/football/bayer-leverkusen-vs-leipzig-tips-20261201-0012/",
+    "status": "settled",
+    "result": null,
+    "outcome": "win",
+    "extraTips": [
+      {
+        "selection": "Over 3.5 Goals",
+        "market": "Total Goals",
+        "odds": 1.9,
+        "stakeUnits": 2,
+        "outcome": "win",
+        "status": "settled"
+      }
+    ],
+    "scrapedAt": "2026-12-02T12:30:42.105Z"
+  },
+  {
+    "source": "freetips",
+    "externalId": null,
+    "sport": "Football",
+    "competition": "Spanish La Liga",
+    "league": "Spanish La Liga",
+    "country": null,
+    "homeTeam": "Real Sociedad",
+    "awayTeam": "Real Madrid",
+    "kickoff": null,
+    "market": "Win & BTTS Yes",
+    "selection": "Real Madrid Win & BTTS",
+    "odds": 2.35,
+    "stakeUnits": 2,
+    "previewTitle": "Real Sociedad vs Real Madrid Predictions & Betting Tips - Los Blancos to Win a High Scoring Match in La Liga",
+    "preview": "Real Sociedad regularly find the net but have conceded nine goals in three games. That’s bad news with a wounded Real Madrid coming to town.",
+    "verdict": "Real Sociedad regularly find the net but have conceded nine goals in three games. That’s bad news with a wounded Real Madrid coming to town.",
+    "tips": [
+      {
+        "bookmaker": "Stake.com",
+        "selection": "Real Madrid Win & BTTS",
+        "market": "Win & BTTS Yes",
+        "odds": 2.35,
+        "units": 2,
+        "betUrl": "https://www.freetips.com/link/422d030210308094711/",
+        "outcome": "lose",
+        "status": "settled"
+      },
+      {
+        "bookmaker": "Stake.com",
+        "selection": "BTTS Yes & Over 3.5",
+        "market": "BTTS & Total Goals",
+        "odds": 2.2,
+        "units": 2,
+        "betUrl": "https://www.freetips.com/link/422d030210308094711/",
+        "outcome": "lose",
+        "status": "settled"
+      },
+      {
+        "bookmaker": "Stake.com",
+        "selection": "Real Madrid Win 3-1",
+        "market": "Correct Score",
+        "odds": 11,
+        "units": 1,
+        "betUrl": "https://www.freetips.com/link/422d030210308094711/",
+        "outcome": "lose",
+        "status": "settled"
+      }
+    ],
+    "analytics": null,
+    "confidenceIndex": null,
+    "predictedScore": null,
+    "detailsUrl": "https://www.freetips.com/football/spanish-la-liga/real-sociedad-vs-real-madrid-predictions-betting-tips-20261130-0034/",
+    "status": "settled",
+    "result": null,
+    "outcome": "lose",
+    "extraTips": [
+      {
+        "selection": "BTTS Yes & Over 3.5",
+        "market": "BTTS & Total Goals",
+        "odds": 2.2,
+        "stakeUnits": 2,
+        "outcome": "lose",
+        "status": "settled"
+      },
+      {
+        "selection": "Real Madrid Win 3-1",
+        "market": "Correct Score",
+        "odds": 11,
+        "stakeUnits": 1,
+        "outcome": "lose",
+        "status": "settled"
+      }
+    ],
+    "scrapedAt": "2026-12-02T17:15:44.887Z"
+  },
+  {
+    "source": "freetips",
+    "externalId": null,
+    "sport": "Football",
+    "competition": "Premier League",
+    "league": "Premier League",
+    "country": null,
+    "homeTeam": "Chelsea",
+    "awayTeam": "Crystal Palace",
+    "kickoff": null,
+    "market": "Full Time Result",
+    "selection": "Chelsea Win",
+    "odds": 1.67,
+    "stakeUnits": 3,
+    "previewTitle": "Chelsea vs Crystal Palace Tips & Predictions - Blues to Win in the Premier League",
+    "preview": "Chelsea can hit back from recent defeats with a win against a Crystal Palace team lacking direction. The Blues can comfortably beat the Eagles in the Premier League.",
+    "verdict": "Chelsea can hit back from recent defeats with a win against a Crystal Palace team lacking direction. The Blues can comfortably beat the Eagles in the Premier League.",
+    "tips": [
+      {
+        "bookmaker": "Stake.com",
+        "selection": "Chelsea Win",
+        "market": "Full Time Result",
+        "odds": 1.67,
+        "units": 3,
+        "betUrl": "https://www.freetips.com/link/422d030210308094711/",
+        "outcome": "win",
+        "status": "settled"
+      }
+    ],
+    "analytics": null,
+    "confidenceIndex": null,
+    "predictedScore": null,
+    "detailsUrl": "https://www.freetips.com/football/english-premier-league/chelsea-vs-crystal-palace-tips-predictions-20261130-0002/",
+    "status": "settled",
+    "result": null,
+    "outcome": "win",
+    "extraTips": [],
+    "scrapedAt": "2026-12-02T17:15:44.887Z"
+  },
+  {
+    "source": "freetips",
+    "externalId": null,
+    "sport": "Football",
+    "competition": "Premier League",
+    "league": "Premier League",
+    "country": null,
+    "homeTeam": "Hull",
+    "awayTeam": "Nottm Forest",
+    "kickoff": null,
+    "market": "Double Chance",
+    "selection": "Hull Win or Draw",
+    "odds": 1.89,
+    "stakeUnits": 3,
+    "previewTitle": "Hull vs Nottingham Forest Betting Tips - In-Form Tigers to Win or Draw in the Premier League",
+    "preview": "Hull are a well-organised side and have taken points off some good Premier League teams at the MKM. Nottingham Forest are lacking away form and the Tigers can secure at least a point here.",
+    "verdict": "Hull are a well-organised side and have taken points off some good Premier League teams at the MKM. Nottingham Forest are lacking away form and the Tigers can secure at least a point here.",
+    "tips": [
+      {
+        "bookmaker": "Stake.com",
+        "selection": "Hull Win or Draw",
+        "market": "Double Chance",
+        "odds": 1.89,
+        "units": 3,
+        "betUrl": "https://www.freetips.com/link/422d030210308094711/",
+        "outcome": "win",
+        "status": "settled"
+      }
+    ],
+    "analytics": null,
+    "confidenceIndex": null,
+    "predictedScore": null,
+    "detailsUrl": "https://www.freetips.com/football/english-premier-league/hull-vs-nottingham-forest-betting-tips-20261130-0009/",
+    "status": "settled",
+    "result": null,
+    "outcome": "win",
+    "extraTips": [],
+    "scrapedAt": "2026-12-02T17:15:44.887Z"
+  },
+  {
+    "source": "freetips",
+    "externalId": null,
+    "sport": "Football",
+    "competition": "Premier League",
+    "league": "Premier League",
+    "country": null,
+    "homeTeam": "Liverpool",
+    "awayTeam": "Sunderland",
+    "kickoff": null,
+    "market": "Win to Nil",
+    "selection": "Liverpool Win to Nil",
+    "odds": 2.5,
+    "stakeUnits": 2,
+    "previewTitle": "Liverpool vs Sunderland Tips & Predictions - Isak to Score in the Premier League",
+    "preview": "Liverpool have been tough to beat recently and Alexander Isak gets amongst the Premier League goals. Isak to score and a Liverpool win to nil against unthreatening Sunderland are the best bets.",
+    "verdict": "Liverpool have been tough to beat recently and Alexander Isak gets amongst the Premier League goals. Isak to score and a Liverpool win to nil against unthreatening Sunderland are the best bets.",
+    "tips": [
+      {
+        "bookmaker": "Roobet ",
+        "selection": "Liverpool Win to Nil",
+        "market": "Win to Nil",
+        "odds": 2.5,
+        "units": 2,
+        "betUrl": "https://www.freetips.com/link/57a5a0c4260605151656/",
+        "outcome": "lose",
+        "status": "settled"
+      },
+      {
+        "bookmaker": "Stake.com",
+        "selection": "Alexander Isak",
+        "market": "Anytime Goalscorer",
+        "odds": 1.91,
+        "units": 2,
+        "betUrl": "https://www.freetips.com/link/422d030210308094711/",
+        "outcome": "lose",
+        "status": "settled"
+      },
+      {
+        "bookmaker": "Roobet ",
+        "selection": "Alexander Isak",
+        "market": "First Goalscorer",
+        "odds": 4.75,
+        "units": 1,
+        "betUrl": "https://www.freetips.com/link/57a5a0c4260605151656/",
+        "outcome": "lose",
+        "status": "settled"
+      }
+    ],
+    "analytics": null,
+    "confidenceIndex": null,
+    "predictedScore": null,
+    "detailsUrl": "https://www.freetips.com/football/english-premier-league/liverpool-vs-sunderland-tips-predictions-20261130-0012/",
+    "status": "settled",
+    "result": null,
+    "outcome": "lose",
+    "extraTips": [
+      {
+        "selection": "Alexander Isak",
+        "market": "Anytime Goalscorer",
+        "odds": 1.91,
+        "stakeUnits": 2,
+        "outcome": "lose",
+        "status": "settled"
+      },
+      {
+        "selection": "Alexander Isak",
+        "market": "First Goalscorer",
+        "odds": 4.75,
+        "stakeUnits": 1,
+        "outcome": "lose",
+        "status": "settled"
+      }
+    ],
+    "scrapedAt": "2026-12-02T17:15:44.887Z"
+  },
+  {
+    "source": "freetips",
+    "externalId": null,
+    "sport": "Football",
+    "competition": "English Premier League",
+    "league": "English Premier League",
+    "country": null,
+    "homeTeam": "Man City",
+    "awayTeam": "Leeds",
+    "kickoff": null,
+    "market": "Anytime Goalscorer",
+    "selection": "Erling Haaland",
+    "odds": 1.75,
+    "stakeUnits": 2,
+    "previewTitle": "Man City vs Leeds Betting Tips & Predictions - Premier League Goals on the Cards",
+    "preview": "Man City have long-term defensive problems and Leeds know how to score. Etihad goals are expected and Erling Haaland can start another scoring streak in the Premier League.",
+    "verdict": "Man City have long-term defensive problems and Leeds know how to score. Etihad goals are expected and Erling Haaland can start another scoring streak in the Premier League.",
+    "tips": [
+      {
+        "bookmaker": "Roobet ",
+        "selection": "Erling Haaland",
+        "market": "Anytime Goalscorer",
+        "odds": 1.75,
+        "units": 2,
+        "betUrl": "https://www.freetips.com/link/57a5a0c4260605151656/",
+        "outcome": "win",
+        "status": "settled"
+      },
+      {
+        "bookmaker": "Roobet ",
+        "selection": "BTTS Yes",
+        "market": "BTTS",
+        "odds": 1.65,
+        "units": 2,
+        "betUrl": "https://www.freetips.com/link/57a5a0c4260605151656/",
+        "outcome": "lose",
+        "status": "settled"
+      },
+      {
+        "bookmaker": "Stake.com",
+        "selection": "Over 2.5 Goals",
+        "market": "Total Goals",
+        "odds": 1.6,
+        "units": 2,
+        "betUrl": "https://www.freetips.com/link/422d030210308094711/",
+        "outcome": "win",
+        "status": "settled"
+      },
+      {
+        "bookmaker": "Roobet ",
+        "selection": "Erling Haaland",
+        "market": "First Goalscorer",
+        "odds": 4,
+        "units": 1,
+        "betUrl": "https://www.freetips.com/link/57a5a0c4260605151656/",
+        "outcome": "win",
+        "status": "settled"
+      }
+    ],
+    "analytics": null,
+    "confidenceIndex": null,
+    "predictedScore": null,
+    "detailsUrl": "https://www.freetips.com/football/english-premier-league/man-city-vs-leeds-betting-tips-predictions-20261130-0020/",
+    "status": "settled",
+    "result": null,
+    "outcome": "win",
+    "extraTips": [
+      {
+        "selection": "BTTS Yes",
+        "market": "BTTS",
+        "odds": 1.65,
+        "stakeUnits": 2,
+        "outcome": "lose",
+        "status": "settled"
+      },
+      {
+        "selection": "Over 2.5 Goals",
+        "market": "Total Goals",
+        "odds": 1.6,
+        "stakeUnits": 2,
+        "outcome": "win",
+        "status": "settled"
+      },
+      {
+        "selection": "Erling Haaland",
+        "market": "First Goalscorer",
+        "odds": 4,
+        "stakeUnits": 1,
+        "outcome": "win",
+        "status": "settled"
+      }
+    ],
+    "scrapedAt": "2026-12-02T17:15:44.887Z"
+  },
+  {
+    "source": "freetips",
+    "externalId": null,
+    "sport": "Football",
+    "competition": "Football",
+    "league": "Football",
+    "country": null,
+    "homeTeam": "Dundee",
+    "awayTeam": "Celtic",
+    "kickoff": null,
+    "market": "Result/Total Goals",
+    "selection": "Celtic/Over 2.5 Goals",
+    "odds": 1.7,
+    "stakeUnits": 4,
+    "previewTitle": "Dundee vs Celtic Predictions & Tips - Goals on the Cards in Premiership Clash",
+    "preview": "Celtic will be desperate to return to winning form, and they should take advantage of a defensively vulnerable Dundee side.I expect an away win with at least three goals, while I also have a stake on Camilo Duran to maintain his fine scoring form.",
+    "verdict": "Celtic will be desperate to return to winning form, and they should take advantage of a defensively vulnerable Dundee side.I expect an away win with at least three goals, while I also have a stake on Camilo Duran to maintain his fine scoring form.",
+    "tips": [
+      {
+        "bookmaker": "Stake.com",
+        "selection": "Celtic/Over 2.5 Goals",
+        "market": "Result/Total Goals",
+        "odds": 1.7,
+        "units": 4,
+        "betUrl": "https://www.freetips.com/link/422d030210308094711/",
+        "outcome": "win",
+        "status": "settled"
+      },
+      {
+        "bookmaker": "Stake.com",
+        "selection": "Celtic Over 2.5",
+        "market": "Team Goals",
+        "odds": 2,
+        "units": 2,
+        "betUrl": "https://www.freetips.com/link/422d030210308094711/",
+        "outcome": "win",
+        "status": "settled"
+      },
+      {
+        "bookmaker": "Stake.com",
+        "selection": "Camilo Duran",
+        "market": "Anytime Goalscorer",
+        "odds": 1.83,
+        "units": 2,
+        "betUrl": "https://www.freetips.com/link/422d030210308094711/",
+        "outcome": "win",
+        "status": "settled"
+      }
+    ],
+    "analytics": null,
+    "confidenceIndex": null,
+    "predictedScore": null,
+    "detailsUrl": "https://www.freetips.com/football/dundee-vs-celtic-predictions-20261201-0020/",
+    "status": "settled",
+    "result": null,
+    "outcome": "win",
+    "extraTips": [
+      {
+        "selection": "Celtic Over 2.5",
+        "market": "Team Goals",
+        "odds": 2,
+        "stakeUnits": 2,
+        "outcome": "win",
+        "status": "settled"
+      },
+      {
+        "selection": "Camilo Duran",
+        "market": "Anytime Goalscorer",
+        "odds": 1.83,
+        "stakeUnits": 2,
+        "outcome": "win",
+        "status": "settled"
+      }
+    ],
+    "scrapedAt": "2026-12-02T17:15:44.887Z"
+  },
+  {
+    "source": "freetips",
+    "externalId": null,
+    "sport": "Football",
+    "competition": "Football",
+    "league": "Football",
+    "country": null,
+    "homeTeam": "Rangers",
+    "awayTeam": "Dundee Utd",
+    "kickoff": null,
+    "market": "Result/Total Goals",
+    "selection": "Rangers Win/Over 2.5",
+    "odds": 1.47,
+    "stakeUnits": 4,
+    "previewTitle": "Rangers vs Dundee United Predictions & Tips - Rangers to Claim High-Scoring Premiership Win",
+    "preview": "Rangers have maintained their winning momentum, while Dundee United's confidence is likely to have been dented by last weekend's heavy home defeat.The in-form hosts should claim a high-scoring win, with Rangers tipped to score at least three goals at Ibrox.",
+    "verdict": "Rangers have maintained their winning momentum, while Dundee United's confidence is likely to have been dented by last weekend's heavy home defeat.The in-form hosts should claim a high-scoring win, with Rangers tipped to score at least three goals at Ibrox.",
+    "tips": [
+      {
+        "bookmaker": "Stake.com",
+        "selection": "Rangers Win/Over 2.5",
+        "market": "Result/Total Goals",
+        "odds": 1.47,
+        "units": 4,
+        "betUrl": "https://www.freetips.com/link/422d030210308094711/",
+        "outcome": "win",
+        "status": "settled"
+      },
+      {
+        "bookmaker": "Stake.com",
+        "selection": "Rangers Over 2.5",
+        "market": "Team Goals",
+        "odds": 1.72,
+        "units": 2,
+        "betUrl": "https://www.freetips.com/link/422d030210308094711/",
+        "outcome": "win",
+        "status": "settled"
+      }
+    ],
+    "analytics": null,
+    "confidenceIndex": null,
+    "predictedScore": null,
+    "detailsUrl": "https://www.freetips.com/football/rangers-vs-dundee-united-predictions-20261201-0018/",
+    "status": "settled",
+    "result": null,
+    "outcome": "win",
+    "extraTips": [
+      {
+        "selection": "Rangers Over 2.5",
+        "market": "Team Goals",
+        "odds": 1.72,
+        "stakeUnits": 2,
+        "outcome": "win",
+        "status": "settled"
+      }
+    ],
+    "scrapedAt": "2026-12-02T17:15:44.887Z"
+  },
+  {
+    "source": "freetips",
+    "externalId": null,
+    "sport": "Football",
+    "competition": "German Cup",
+    "league": "German Cup",
+    "country": null,
+    "homeTeam": "Eintracht Frankfurt",
+    "awayTeam": "Borussia Dortmund",
+    "kickoff": null,
+    "market": "Full-Time Result",
+    "selection": "Draw",
+    "odds": 3.9,
+    "stakeUnits": 2,
+    "previewTitle": "Eintracht Frankfurt vs Borussia Dortmund Tips & Live Stream – Extra-Time Needed in the German Cup",
+    "preview": "Eintracht Frankfurt have been a tough team to beat recently and three of their last four home matches against Dortmund ended without a winner. I am predicting another stalemate on Wednesday.",
+    "verdict": "Eintracht Frankfurt have been a tough team to beat recently and three of their last four home matches against Dortmund ended without a winner. I am predicting another stalemate on Wednesday.",
+    "tips": [
+      {
+        "bookmaker": "Stake.com",
+        "selection": "Draw",
+        "market": "Full-Time Result",
+        "odds": 3.9,
+        "units": 2,
+        "betUrl": "https://www.freetips.com/link/422d030210308094711/",
+        "outcome": "win",
+        "status": "settled"
+      },
+      {
+        "bookmaker": "Stake.com",
+        "selection": "Draw & BTTS Yes",
+        "market": "Result/Both to Score",
+        "odds": 4.5,
+        "units": 1,
+        "betUrl": "https://www.freetips.com/link/422d030210308094711/",
+        "outcome": "lose",
+        "status": "settled"
+      }
+    ],
+    "analytics": null,
+    "confidenceIndex": null,
+    "predictedScore": null,
+    "detailsUrl": "https://www.freetips.com/football/eintracht-frankfurt-vs-borussia-dortmund-tips-20261201-0011/",
+    "status": "settled",
+    "result": null,
+    "outcome": "win",
+    "extraTips": [
+      {
+        "selection": "Draw & BTTS Yes",
+        "market": "Result/Both to Score",
+        "odds": 4.5,
+        "stakeUnits": 1,
+        "outcome": "lose",
+        "status": "settled"
+      }
+    ],
+    "scrapedAt": "2026-12-02T17:15:44.887Z"
+  },
+  {
+    "source": "freetips",
+    "externalId": null,
+    "sport": "Football",
+    "competition": "Coppa Italia",
+    "league": "Coppa Italia",
+    "country": null,
+    "homeTeam": "Como",
+    "awayTeam": "Cremonese",
+    "kickoff": null,
+    "market": "Handicap",
+    "selection": "Como -1",
+    "odds": 1.58,
+    "stakeUnits": 3,
+    "previewTitle": "Como vs Cremonese Predictions & Betting Tips - Como's Winning Form to Continue in the Coppa Italia",
+    "preview": "Como can’t stop winning, especially at home where their previous five matches ended in wins to nil. Cremonese have not been convincing in Serie B, a comfortable home win on the cards in the Coppa Italia.",
+    "verdict": "Como can’t stop winning, especially at home where their previous five matches ended in wins to nil. Cremonese have not been convincing in Serie B, a comfortable home win on the cards in the Coppa Italia.",
+    "tips": [
+      {
+        "bookmaker": "Stake.com",
+        "selection": "Como -1",
+        "market": "Handicap",
+        "odds": 1.58,
+        "units": 3,
+        "betUrl": "https://www.freetips.com/link/422d030210308094711/",
+        "outcome": "lose",
+        "status": "settled"
+      },
+      {
+        "bookmaker": "Stake.com",
+        "selection": "Como",
+        "market": "Win To Nil",
+        "odds": 1.95,
+        "units": 2,
+        "betUrl": "https://www.freetips.com/link/422d030210308094711/",
+        "outcome": "lose",
+        "status": "settled"
+      }
+    ],
+    "analytics": null,
+    "confidenceIndex": null,
+    "predictedScore": null,
+    "detailsUrl": "https://www.freetips.com/football/como-vs-cremonese-predictions-betting-tips-20261130-0028/",
+    "status": "settled",
+    "result": null,
+    "outcome": "lose",
+    "extraTips": [
+      {
+        "selection": "Como",
+        "market": "Win To Nil",
+        "odds": 1.95,
+        "stakeUnits": 2,
+        "outcome": "lose",
+        "status": "settled"
+      }
+    ],
+    "scrapedAt": "2026-12-02T17:15:44.887Z"
+  },
+  {
+    "source": "freetips",
+    "externalId": null,
+    "sport": "Football",
+    "competition": "Premier League",
+    "league": "Premier League",
+    "country": null,
+    "homeTeam": "Aston Villa",
+    "awayTeam": "Everton",
+    "kickoff": null,
+    "market": "Full Time Result",
+    "selection": "Draw",
+    "odds": 3.75,
+    "stakeUnits": 3,
+    "previewTitle": "Aston Villa vs Everton Betting Tips - Draw the Best Bet in the Premier League",
+    "preview": "Aston Villa have been unconvincing recently and Everton have struggled on the road all season. These well-matched Premier League sides can share the points.",
+    "verdict": "Aston Villa have been unconvincing recently and Everton have struggled on the road all season. These well-matched Premier League sides can share the points.",
+    "tips": [
+      {
+        "bookmaker": "Stake.com",
+        "selection": "Draw",
+        "market": "Full Time Result",
+        "odds": 3.75,
+        "units": 3,
+        "betUrl": "https://www.freetips.com/link/422d030210308094711/",
+        "outcome": "win",
+        "status": "settled"
+      },
+      {
+        "bookmaker": "Roobet ",
+        "selection": "1-1 Draw",
+        "market": "Correct Score",
+        "odds": 7.5,
+        "units": 1,
+        "betUrl": "https://www.freetips.com/link/57a5a0c4260605151656/",
+        "outcome": "lose",
+        "status": "settled"
+      }
+    ],
+    "analytics": null,
+    "confidenceIndex": null,
+    "predictedScore": null,
+    "detailsUrl": "https://www.freetips.com/football/english-premier-league/aston-villa-vs-everton-betting-tips-20261201-0001/",
+    "status": "settled",
+    "result": null,
+    "outcome": "win",
+    "extraTips": [
+      {
+        "selection": "1-1 Draw",
+        "market": "Correct Score",
+        "odds": 7.5,
+        "stakeUnits": 1,
+        "outcome": "lose",
+        "status": "settled"
+      }
+    ],
+    "scrapedAt": "2026-12-02T17:15:44.887Z"
+  },
+  {
+    "source": "freetips",
+    "externalId": null,
+    "sport": "Football",
+    "competition": "Premier League",
+    "league": "Premier League",
+    "country": null,
+    "homeTeam": "Bournemouth",
+    "awayTeam": "Brighton",
+    "kickoff": null,
+    "market": "Full Time Result",
+    "selection": "Bournemouth Win",
+    "odds": 2.2,
+    "stakeUnits": 3,
+    "previewTitle": "Bournemouth vs Brighton Tips & Predictions - Cherries on a Roll in the Premier League",
+    "preview": "Bournemouth are a top side and have brushed aside recent opponents at home. Brighton’s high-flying Premier League start has slowed recently and the Cherries can take advantage with a home triumph.",
+    "verdict": "Bournemouth are a top side and have brushed aside recent opponents at home. Brighton’s high-flying Premier League start has slowed recently and the Cherries can take advantage with a home triumph.",
+    "tips": [
+      {
+        "bookmaker": "Stake.com",
+        "selection": "Bournemouth Win",
+        "market": "Full Time Result",
+        "odds": 2.2,
+        "units": 3,
+        "betUrl": "https://www.freetips.com/link/422d030210308094711/",
+        "outcome": "lose",
+        "status": "settled"
+      }
+    ],
+    "analytics": null,
+    "confidenceIndex": null,
+    "predictedScore": null,
+    "detailsUrl": "https://www.freetips.com/football/english-premier-league/bournemouth-vs-brighton-tips-predictions-20261201-0002/",
+    "status": "settled",
+    "result": null,
+    "outcome": "lose",
+    "extraTips": [],
+    "scrapedAt": "2026-12-02T17:15:44.887Z"
+  },
+  {
+    "source": "freetips",
+    "externalId": null,
+    "sport": "Football",
+    "competition": "Premier League",
+    "league": "Premier League",
+    "country": null,
+    "homeTeam": "Brentford",
+    "awayTeam": "Arsenal",
+    "kickoff": null,
+    "market": "Double Chance",
+    "selection": "Brentford Win or Draw",
+    "odds": 1.91,
+    "stakeUnits": 3,
+    "previewTitle": "Brentford vs Arsenal Betting Tips & Predictions - Bees to Win or Draw in the Premier League",
+    "preview": "Brentford are tough to play against at the Gtech and Arsenal are struggling to break their run of recent draws. The Bees are strong enough to cover the double chance market at home.",
+    "verdict": "Brentford are tough to play against at the Gtech and Arsenal are struggling to break their run of recent draws. The Bees are strong enough to cover the double chance market at home.",
+    "tips": [
+      {
+        "bookmaker": "Stake.com",
+        "selection": "Brentford Win or Draw",
+        "market": "Double Chance",
+        "odds": 1.91,
+        "units": 3,
+        "betUrl": "https://www.freetips.com/link/422d030210308094711/",
+        "outcome": "win",
+        "status": "settled"
+      }
+    ],
+    "analytics": null,
+    "confidenceIndex": null,
+    "predictedScore": null,
+    "detailsUrl": "https://www.freetips.com/football/english-premier-league/brentford-vs-arsenal-betting-tips-predictions-20261201-0003/",
+    "status": "settled",
+    "result": null,
+    "outcome": "win",
+    "extraTips": [],
+    "scrapedAt": "2026-12-02T17:15:44.887Z"
+  },
+  {
+    "source": "freetips",
+    "externalId": null,
+    "sport": "Golf",
+    "competition": "Golf",
+    "league": "Golf",
+    "country": null,
+    "homeTeam": "Australian Open Golf",
+    "awayTeam": "Field",
+    "kickoff": null,
+    "market": "Each-Way",
+    "selection": "Tom McKibbin",
+    "odds": 23,
+    "stakeUnits": 1,
+    "previewTitle": "Australian Open Golf Tips - 4 best bets for DP World Tour victory in Melbourne",
+    "preview": "Min Woo Lee can convert his recent results into a victory in Melbourne this weekend.Niemann has the form to secure his second Australian Open title come Sunday. Noren will fancy his chances of winning the title at Kingston Heath GC after recording three top-ten places in his last seven starts.McKibbin has been showing signs that he is ready to return to the winner's circle.",
+    "verdict": "Min Woo Lee can convert his recent results into a victory in Melbourne this weekend.Niemann has the form to secure his second Australian Open title come Sunday. Noren will fancy his chances of winning the title at Kingston Heath GC after recording three top-ten places in his last seven starts.McKibbin has been showing signs that he is ready to return to the winner's circle.",
+    "tips": [
+      {
+        "bookmaker": "Linebet (NEWBONUS) FT & network",
+        "selection": "Tom McKibbin",
+        "market": "Each-Way",
+        "odds": 23,
+        "units": 1,
+        "betUrl": "https://www.freetips.com/link/c7c0255e200817173706/",
+        "outcome": "win",
+        "status": "settled"
+      },
+      {
+        "bookmaker": "Stake.com",
+        "selection": "Alex Noren",
+        "market": "Each-Way",
+        "odds": 19,
+        "units": 1,
+        "betUrl": "https://www.freetips.com/link/422d030210308094711/",
+        "outcome": "win",
+        "status": "settled"
+      },
+      {
+        "bookmaker": "1xBet",
+        "selection": "Min Woo Lee",
+        "market": "Each-Way",
+        "odds": 13,
+        "units": 1,
+        "betUrl": "https://www.freetips.com/link/d6a163ef190612112956/",
+        "outcome": "win",
+        "status": "settled"
+      },
+      {
+        "bookmaker": "1win (NEWBONUS - default)",
+        "selection": "Joaquin Niemann",
+        "market": "Each-Way",
+        "odds": 13,
+        "units": 1,
+        "betUrl": "https://www.freetips.com/link/d7dbb427231220193539/",
+        "outcome": "win",
+        "status": "settled"
+      }
+    ],
+    "analytics": null,
+    "confidenceIndex": null,
+    "predictedScore": null,
+    "detailsUrl": "https://www.freetips.com/golf/australian-open-golf-tips-20261202-0003/",
+    "status": "settled",
+    "result": null,
+    "outcome": "win",
+    "extraTips": [
+      {
+        "selection": "Alex Noren",
+        "market": "Each-Way",
+        "odds": 19,
+        "stakeUnits": 1,
+        "outcome": "win",
+        "status": "settled"
+      },
+      {
+        "selection": "Min Woo Lee",
+        "market": "Each-Way",
+        "odds": 13,
+        "stakeUnits": 1,
+        "outcome": "win",
+        "status": "settled"
+      },
+      {
+        "selection": "Joaquin Niemann",
+        "market": "Each-Way",
+        "odds": 13,
+        "stakeUnits": 1,
+        "outcome": "win",
+        "status": "settled"
+      }
+    ],
+    "scrapedAt": "2026-12-02T17:15:44.887Z"
+  },
+  {
+    "source": "freetips",
+    "externalId": null,
+    "sport": "Basketball",
+    "competition": "Basketball",
+    "league": "Basketball",
+    "country": null,
+    "homeTeam": "DET Pistons",
+    "awayTeam": "MEM Grizzlies",
+    "kickoff": null,
+    "market": "Spread",
+    "selection": "Detroit -7.5",
+    "odds": 1.9,
+    "stakeUnits": 4,
+    "previewTitle": "Detroit Pistons vs Memphis Grizzlies Betting Tips – Pistons To Down Short-Handed Grizzlies In NBA",
+    "preview": "Memphis stacked up wins and covers throughout November, but this is a spot where their long list of injuries could catch up with them.Detroit can get the better of a short-handed Grizzlies team that is playing on no day’s rest.",
+    "verdict": "Memphis stacked up wins and covers throughout November, but this is a spot where their long list of injuries could catch up with them.Detroit can get the better of a short-handed Grizzlies team that is playing on no day’s rest.",
+    "tips": [
+      {
+        "bookmaker": "Stake.com",
+        "selection": "Detroit -7.5",
+        "market": "Spread",
+        "odds": 1.9,
+        "units": 4,
+        "betUrl": "https://www.freetips.com/link/422d030210308094711/",
+        "outcome": "win",
+        "status": "settled"
+      },
+      {
+        "bookmaker": "Stake.com",
+        "selection": "Under 216.5",
+        "market": "Total Points",
+        "odds": 1.9,
+        "units": 2,
+        "betUrl": "https://www.freetips.com/link/422d030210308094711/",
+        "outcome": "win",
+        "status": "settled"
+      }
+    ],
+    "analytics": null,
+    "confidenceIndex": null,
+    "predictedScore": null,
+    "detailsUrl": "https://www.freetips.com/basketball/detroit-pistons-vs-memphis-grizzlies-nba-betting-tips-20261202-0004/",
+    "status": "settled",
+    "result": null,
+    "outcome": "win",
+    "extraTips": [
+      {
+        "selection": "Under 216.5",
+        "market": "Total Points",
+        "odds": 1.9,
+        "stakeUnits": 2,
+        "outcome": "win",
+        "status": "settled"
+      }
+    ],
+    "scrapedAt": "2026-12-02T17:15:44.887Z"
+  },
+  {
+    "source": "freetips",
+    "externalId": null,
+    "sport": "Basketball",
+    "competition": "Basketball",
+    "league": "Basketball",
+    "country": null,
+    "homeTeam": "PHI 76ers",
+    "awayTeam": "DEN Nuggets",
+    "kickoff": null,
+    "market": "Spread",
+    "selection": "Philadelphia +6.5",
+    "odds": 1.9,
+    "stakeUnits": 4,
+    "previewTitle": "Philadelphia 76ers vs Denver Nuggets Betting Tips – Take Sixers & Free Points In NBA",
+    "preview": "The betting line suggests the 76ers are likely to rest or limit the minutes of some of their aging stars tonight.However, it is tough to have much confidence in a Denver team that has underwhelmed through the first couple of months of the season, so we are taking the Sixers and the points.",
+    "verdict": "The betting line suggests the 76ers are likely to rest or limit the minutes of some of their aging stars tonight.However, it is tough to have much confidence in a Denver team that has underwhelmed through the first couple of months of the season, so we are taking the Sixers and the points.",
+    "tips": [
+      {
+        "bookmaker": "1xBet",
+        "selection": "Philadelphia +6.5",
+        "market": "Spread",
+        "odds": 1.9,
+        "units": 4,
+        "betUrl": "https://www.freetips.com/link/d6a163ef190612112956/",
+        "outcome": "win",
+        "status": "settled"
+      },
+      {
+        "bookmaker": "1xBet",
+        "selection": "Under 226.5",
+        "market": "Total Points",
+        "odds": 1.9,
+        "units": 2,
+        "betUrl": "https://www.freetips.com/link/d6a163ef190612112956/",
+        "outcome": "win",
+        "status": "settled"
+      }
+    ],
+    "analytics": null,
+    "confidenceIndex": null,
+    "predictedScore": null,
+    "detailsUrl": "https://www.freetips.com/basketball/philadelphia-76ers-vs-denver-nuggets-nba-betting-tips-20261202-0005/",
+    "status": "settled",
+    "result": null,
+    "outcome": "win",
+    "extraTips": [
+      {
+        "selection": "Under 226.5",
+        "market": "Total Points",
+        "odds": 1.9,
+        "stakeUnits": 2,
+        "outcome": "win",
+        "status": "settled"
+      }
+    ],
+    "scrapedAt": "2026-12-02T17:15:44.887Z"
+  },
+  {
+    "source": "freetips",
+    "externalId": null,
+    "sport": "Basketball",
+    "competition": "Basketball",
+    "league": "Basketball",
+    "country": null,
+    "homeTeam": "SA Spurs",
+    "awayTeam": "TOR Raptors",
+    "kickoff": null,
+    "market": "Spread",
+    "selection": "San Antonio -13.5",
+    "odds": 1.85,
+    "stakeUnits": 4,
+    "previewTitle": "San Antonio Spurs vs Toronto Raptors Betting Tips – Spurs To Power Past Raptors In NBA",
+    "preview": "Toronto ran Houston close last night, but they ultimately came up short and now they head to San Antonio on no rest.The Spurs have made a strong start and they can take advantage, covering a double digit spread as they win this matchup.",
+    "verdict": "Toronto ran Houston close last night, but they ultimately came up short and now they head to San Antonio on no rest.The Spurs have made a strong start and they can take advantage, covering a double digit spread as they win this matchup.",
+    "tips": [
+      {
+        "bookmaker": "Shuffle Sport (MAXBONUS) FT",
+        "selection": "San Antonio -13.5",
+        "market": "Spread",
+        "odds": 1.85,
+        "units": 4,
+        "betUrl": "https://www.freetips.com/link/10c4684d240703114815/",
+        "outcome": "lose",
+        "status": "settled"
+      },
+      {
+        "bookmaker": "Shuffle Sport (MAXBONUS) FT",
+        "selection": "Over 215.5",
+        "market": "Total Points",
+        "odds": 1.9,
+        "units": 2,
+        "betUrl": "https://www.freetips.com/link/10c4684d240703114815/",
+        "outcome": "win",
+        "status": "settled"
+      }
+    ],
+    "analytics": null,
+    "confidenceIndex": null,
+    "predictedScore": null,
+    "detailsUrl": "https://www.freetips.com/basketball/san-antonio-spurs-vs-toronto-raptors-nba-betting-tips-20261202-0009/",
+    "status": "settled",
+    "result": null,
+    "outcome": "lose",
+    "extraTips": [
+      {
+        "selection": "Over 215.5",
+        "market": "Total Points",
+        "odds": 1.9,
+        "stakeUnits": 2,
+        "outcome": "win",
+        "status": "settled"
+      }
+    ],
+    "scrapedAt": "2026-12-02T17:15:44.887Z"
+  },
+  {
+    "source": "freetips",
+    "externalId": null,
+    "sport": "Golf",
+    "competition": "Golf",
+    "league": "Golf",
+    "country": null,
+    "homeTeam": "Nedbank Golf Challenge",
+    "awayTeam": "Field",
+    "kickoff": null,
+    "market": "Each-Way",
+    "selection": "Bryson DeChambeau",
+    "odds": 9,
+    "stakeUnits": 2,
+    "previewTitle": "Nedbank Golf Challenge Betting Tips & Preview - 4 DP World Tour bets for Sun City",
+    "preview": "DeChambeau has been knocking hard on the door lately and can emerge victorious at the Gary Player Country Club come Sunday.Reitan will look to cap off his recent results by winning the Nedbank Golf Challenge back-to-back.Burmester has been there or thereabouts lately and should enter calculations in Sun City this weekend.Lindell has been showing signs that he is ready to produce a top result and can make the frame in South Africa.",
+    "verdict": "DeChambeau has been knocking hard on the door lately and can emerge victorious at the Gary Player Country Club come Sunday.Reitan will look to cap off his recent results by winning the Nedbank Golf Challenge back-to-back.Burmester has been there or thereabouts lately and should enter calculations in Sun City this weekend.Lindell has been showing signs that he is ready to produce a top result and can make the frame in South Africa.",
+    "tips": [
+      {
+        "bookmaker": "1xBet",
+        "selection": "Bryson DeChambeau",
+        "market": "Each-Way",
+        "odds": 9,
+        "units": 2,
+        "betUrl": "https://www.freetips.com/link/d6a163ef190612112956/",
+        "outcome": "win",
+        "status": "settled"
+      },
+      {
+        "bookmaker": "Razed Sport NEWBONUS",
+        "selection": "Oliver Lindell",
+        "market": "Each-Way",
+        "odds": 34,
+        "units": 1,
+        "betUrl": "https://www.freetips.com/link/60cfc3cd240618102352/",
+        "outcome": "win",
+        "status": "settled"
+      },
+      {
+        "bookmaker": "Rainbet (PLAY2100) FT",
+        "selection": "Dean Burmester",
+        "market": "Each-Way",
+        "odds": 26,
+        "units": 1,
+        "betUrl": "https://www.freetips.com/link/e1b9d2c7260225145737/",
+        "outcome": "win",
+        "status": "settled"
+      },
+      {
+        "bookmaker": "Shuffle Sport (MAXBONUS) FT",
+        "selection": "Kristoffer Reitan",
+        "market": "Each-Way",
+        "odds": 15,
+        "units": 1,
+        "betUrl": "https://www.freetips.com/link/10c4684d240703114815/",
+        "outcome": "win",
+        "status": "settled"
+      }
+    ],
+    "analytics": null,
+    "confidenceIndex": null,
+    "predictedScore": null,
+    "detailsUrl": "https://www.freetips.com/golf/nedbank-golf-challenge-tips-20261202-0007/",
+    "status": "settled",
+    "result": null,
+    "outcome": "win",
+    "extraTips": [
+      {
+        "selection": "Oliver Lindell",
+        "market": "Each-Way",
+        "odds": 34,
+        "stakeUnits": 1,
+        "outcome": "win",
+        "status": "settled"
+      },
+      {
+        "selection": "Dean Burmester",
+        "market": "Each-Way",
+        "odds": 26,
+        "stakeUnits": 1,
+        "outcome": "win",
+        "status": "settled"
+      },
+      {
+        "selection": "Kristoffer Reitan",
+        "market": "Each-Way",
+        "odds": 15,
+        "stakeUnits": 1,
+        "outcome": "win",
+        "status": "settled"
+      }
+    ],
+    "scrapedAt": "2026-12-02T17:15:44.887Z"
+  },
+  {
+    "source": "freetips",
+    "externalId": null,
+    "sport": "Football",
+    "competition": "Football",
+    "league": "Football",
+    "country": null,
+    "homeTeam": "Machida Zelvia",
+    "awayTeam": "Tampines Rovers",
+    "kickoff": null,
+    "market": "Result/Total Goals",
+    "selection": "Machida/Over 2.5",
+    "odds": 1.44,
+    "stakeUnits": 4,
+    "previewTitle": "Machida Zelvia vs Tampines Rovers Predictions & Tips - Machida to Claim Comfortable AFC Two Win",
+    "preview": "Tampines have struggled badly in Group G and the Singapore side could fall to another heavy defeat on Thursday. I'm backing Machida to claim a comfortable win with at least three match goals expected in Japan.",
+    "verdict": "Tampines have struggled badly in Group G and the Singapore side could fall to another heavy defeat on Thursday. I'm backing Machida to claim a comfortable win with at least three match goals expected in Japan.",
+    "tips": [
+      {
+        "bookmaker": "Stake.com",
+        "selection": "Machida/Over 2.5",
+        "market": "Result/Total Goals",
+        "odds": 1.44,
+        "units": 4,
+        "betUrl": "https://www.freetips.com/link/422d030210308094711/",
+        "outcome": "win",
+        "status": "settled"
+      },
+      {
+        "bookmaker": "Stake.com",
+        "selection": "Machida -2",
+        "market": "Asian Handicap",
+        "odds": 1.66,
+        "units": 2,
+        "betUrl": "https://www.freetips.com/link/422d030210308094711/",
+        "outcome": "win",
+        "status": "settled"
+      },
+      {
+        "bookmaker": "Stake.com",
+        "selection": "Machida Zelvia 3-0",
+        "market": "Correct Score",
+        "odds": 8,
+        "units": 1,
+        "betUrl": "https://www.freetips.com/link/422d030210308094711/",
+        "outcome": "win",
+        "status": "settled"
+      }
+    ],
+    "analytics": null,
+    "confidenceIndex": null,
+    "predictedScore": null,
+    "detailsUrl": "https://www.freetips.com/football/machida-zelvia-vs-tampines-rovers-predictions-20261202-0020/",
+    "status": "settled",
+    "result": null,
+    "outcome": "win",
+    "extraTips": [
+      {
+        "selection": "Machida -2",
+        "market": "Asian Handicap",
+        "odds": 1.66,
+        "stakeUnits": 2,
+        "outcome": "win",
+        "status": "settled"
+      },
+      {
+        "selection": "Machida Zelvia 3-0",
+        "market": "Correct Score",
+        "odds": 8,
+        "stakeUnits": 1,
+        "outcome": "win",
+        "status": "settled"
+      }
+    ],
+    "scrapedAt": "2026-12-02T17:15:44.887Z",
+    "postponed": true
+  }
+]
