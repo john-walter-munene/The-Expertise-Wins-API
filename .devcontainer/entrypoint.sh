@@ -24,4 +24,34 @@ install_if_missing() {
 install_if_missing next /workspace/frontend
 install_if_missing express /workspace/backend
 
+# The generated Prisma client can outlive the JS runtime it was built against
+# inside the shared backend_node_modules volume: a stale query engine then
+# panics at runtime ("Failed to deserialize constructor options ... missing
+# field enableTracing") and every API query fails while the published port
+# still looks open. Regenerate when the client itself is broken. A database
+# that is merely unreachable (still starting) must not trigger a needless
+# generate, so the probe tells the two apart by exit code:
+#   0 = connected, 1 = DB unreachable but client fine, 2 = client broken.
+prisma_client_state() {
+  node -e '
+    const { PrismaClient } = require("/workspace/backend/node_modules/@prisma/client");
+    const p = new PrismaClient();
+    p.$queryRawUnsafe("select 1")
+      .then(() => process.exit(0))
+      .catch((e) => {
+        const msg = String(e && e.message ? e.message : e);
+        if (/reach database server|P1000|P1001|P1002|Authentication failed/i.test(msg)) process.exit(1);
+        process.exit(2);
+      });
+  ' >/dev/null 2>&1
+}
+prisma_client_state || PRISMA_STATE=$?
+PRISMA_STATE=${PRISMA_STATE:-0}
+case "$PRISMA_STATE" in
+  2)
+    echo "Regenerating stale Prisma client in backend..."
+    (cd /workspace/backend && npx prisma generate) || true
+    ;;
+esac
+
 exec "$@"

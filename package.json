@@ -22,7 +22,11 @@
     "sync:prod": "npm run --prefix cli sync:prod",
     "sync:dry": "npm run --prefix cli sync:dry",
     "expertise:sync": "npm run expertise && npm run sync",
-    "settlement:sync": "npm run settlement && npm run sync"
+    "settlement:sync": "npm run settlement && npm run sync",
+    "sync:recent": "node cli/sync-recent.js --target=local",
+    "sync:prod:recent": "node cli/sync-recent.js --target=production",
+    "sync:specific": "node cli/sync-specific-date.js --target=local",
+    "sync:prod:specific": "node cli/sync-specific-date.js --target=production"
   },
   "devDependencies": {
     "concurrently": "^8.2.2"
